@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Galeria PROJECT.ZS – zdjęcia i filmy z koncertów, eventów i after party w Szczecinie." />
+    <title>Galeria – PROJECT.ZS</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="/src/styles/global.css" />
+    <link rel="stylesheet" href="/src/styles/gallery.css" />
+</head>
+
+<body>
+
+    <!-- SVG Drip Filter -->
+    <svg class="drip-filter-svg" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+            <filter id="drip-filter">
+                <feTurbulence type="turbulence" baseFrequency="0.01 0.06" numOctaves="3" seed="3" result="turbulence" />
+                <feDisplacementMap in="SourceGraphic" in2="turbulence" scale="6" xChannelSelector="R"
+                    yChannelSelector="G" />
+            </filter>
+        </defs>
+    </svg>
+
+    <!-- NAV -->
+    <nav class="nav" id="nav">
+        <a href="../index.html" class="nav-logo">PROJECT.ZS</a>
+        <div class="nav-links">
+            <a href="../index.html" class="nav-link"><span class="num">01</span>Home</a>
+            <a href="events.html" class="nav-link"><span class="num">02</span>Events</a>
+            <a href="lineup.html" class="nav-link"><span class="num">03</span>Line-Up</a>
+            <a href="shop.html" class="nav-link"><span class="num">04</span>Shop</a>
+            <a href="gallery.html" class="nav-link active"><span class="num">05</span>Galeria</a>
+            <a href="about.html" class="nav-link"><span class="num">06</span>O Nas</a>
+            <a href="contact.html" class="nav-link"><span class="num">07</span>Kontakt</a>
+        </div>
+        <div class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></div>
+    </nav>
+    <div class="nav-mobile" id="mobileMenu">
+        <a href="../index.html" class="nav-link"><span class="num">01</span>Home</a>
+        <a href="events.html" class="nav-link"><span class="num">02</span>Events</a>
+        <a href="lineup.html" class="nav-link"><span class="num">03</span>Line-Up</a>
+        <a href="shop.html" class="nav-link"><span class="num">04</span>Shop</a>
+        <a href="gallery.html" class="nav-link active"><span class="num">05</span>Galeria</a>
+        <a href="about.html" class="nav-link"><span class="num">06</span>O Nas</a>
+        <a href="contact.html" class="nav-link"><span class="num">07</span>Kontakt</a>
+    </div>
+
+    <!-- HERO -->
+    <section class="gallery-hero">
+        <div class="container">
+            <h1 class="section-title reveal"><span class="accent-text">Galeria</span></h1>
+            <p class="reveal" style="color: var(--gray-light); font-size: var(--fs-lg); max-width: 600px;">Foty i filmy
+                z naszych eventów. Poczuj atmosferę.</p>
+        </div>
+    </section>
+
+    <!-- FILTERS + GALLERY -->
+    <section class="section">
+        <div class="container">
+            <div class="gallery-filters reveal">
+                <button class="gallery-filter active" onclick="filterGallery('all')">Wszystko</button>
+                <button class="gallery-filter" onclick="filterGallery('v4')">V4</button>
+                <button class="gallery-filter" onclick="filterGallery('v3')">V3 – Kaz Bałagane</button>
+                <button class="gallery-filter" onclick="filterGallery('v2')">V2</button>
+                <button class="gallery-filter" onclick="filterGallery('merch')">Merch</button>
+            </div>
+
+            <div class="gallery-masonry" id="gallery">
+
+                <div class="gallery-item reveal" data-category="v3" onclick="openLightbox(0)">
+                    <div class="gallery-item-media"
+                        style="height: 300px; background: linear-gradient(135deg, #2a1a0a, #1a0a1a); display:flex; align-items:center; justify-content:center; font-family: var(--font-heading); font-size: var(--fs-xl); color: var(--gray-dark);">
+                        V3 · Stage</div>
+                    <div class="gallery-item-overlay">
+                        <div class="gallery-item-icon">🔍</div>
+                    </div>
+                </div>
+
+                <div class="gallery-item reveal" data-category="v3" onclick="openLightbox(1)">
+                    <div class="gallery-item-media"
+                        style="height: 400px; background: linear-gradient(135deg, #0a1a2a, #1a0a2a); display:flex; align-items:center; justify-content:center; font-family: var(--font-heading); font-size: var(--fs-xl); color: var(--gray-dark);">
+                        V3 · Crowd</div>
+                    <div class="gallery-item-overlay">
+                        <div class="gallery-item-icon">🔍</div>
+                    </div>
+                </div>
+
+                <div class="gallery-item reveal" data-category="merch" onclick="openLightbox(2)">
+                    <div class="gallery-item-media"
+                        style="height: 250px; background: linear-gradient(180deg, #1a1a1a, #0a0a0a); display:flex; align-items:center; justify-content:center; font-family: var(--font-heading); font-size: var(--fs-xl); color: var(--gray-dark);">
+                        Merch Shoot</div>
+                    <div class="gallery-item-overlay">
+                        <div class="gallery-item-icon">🔍</div>
+                    </div>
+                </div>
+
+                <div class="gallery-item reveal" data-category="v3" onclick="openLightbox(3)">
+                    <div class="gallery-item-media"
+                        style="height: 350px; background: linear-gradient(135deg, #1a0a0a, #2a1a1a); display:flex; align-items:center; justify-content:center; font-family: var(--font-heading); font-size: var(--fs-xl); color: var(--gray-dark);">
+                        V3 · Kaz</div>
+                    <div class="gallery-item-overlay">
+                        <div class="gallery-item-icon">🔍</div>
+                    </div>
+                </div>
+
+                <div class="gallery-item reveal" data-category="v2" onclick="openLightbox(4)">
+                    <div class="gallery-item-media"
+                        style="height: 280px; background: linear-gradient(135deg, #0a2a1a, #1a1a0a); display:flex; align-items:center; justify-content:center; font-family: var(--font-heading); font-size: var(--fs-xl); color: var(--gray-dark);">
+                        V2 · Night</div>
+                    <div class="gallery-item-overlay">
+                        <div class="gallery-item-icon">🔍</div>
+                    </div>
+                </div>
+
+                <div class="gallery-item reveal" data-category="v3" onclick="openLightbox(5)">
+                    <div class="gallery-item-media"
+                        style="height: 320px; background: linear-gradient(135deg, #2a0a2a, #0a1a2a); display:flex; align-items:center; justify-content:center; font-family: var(--font-heading); font-size: var(--fs-xl); color: var(--gray-dark);">
+                        V3 · After</div>
+                    <div class="gallery-item-overlay">
+                        <div class="gallery-item-icon">🔍</div>
+                    </div>
+                </div>
+
+                <div class="gallery-item reveal" data-category="v2" onclick="openLightbox(6)">
+                    <div class="gallery-item-media"
+                        style="height: 380px; background: linear-gradient(135deg, #1a1a2a, #2a1a0a); display:flex; align-items:center; justify-content:center; font-family: var(--font-heading); font-size: var(--fs-xl); color: var(--gray-dark);">
+                        V2 · Vibes</div>
+                    <div class="gallery-item-overlay">
+                        <div class="gallery-item-icon">🔍</div>
+                    </div>
+                </div>
+
+                <div class="gallery-item reveal" data-category="merch" onclick="openLightbox(7)">
+                    <div class="gallery-item-media"
+                        style="height: 260px; background: linear-gradient(180deg, #1f1f1f, #0a0a0a); display:flex; align-items:center; justify-content:center; font-family: var(--font-heading); font-size: var(--fs-xl); color: var(--gray-dark);">
+                        ZS Gear</div>
+                    <div class="gallery-item-overlay">
+                        <div class="gallery-item-icon">🔍</div>
+                    </div>
+                </div>
+
+                <div class="gallery-item reveal" data-category="v3" onclick="openLightbox(8)">
+                    <div class="gallery-item-media"
+                        style="height: 340px; background: linear-gradient(135deg, #0a0a2a, #2a0a0a); display:flex; align-items:center; justify-content:center; font-family: var(--font-heading); font-size: var(--fs-xl); color: var(--gray-dark);">
+                        V3 · Fam</div>
+                    <div class="gallery-item-overlay">
+                        <div class="gallery-item-icon">🔍</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- LIGHTBOX -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" onclick="closeLightbox()">✕</button>
+        <button class="lightbox-nav lightbox-prev" onclick="prevLightbox()">‹</button>
+        <div id="lightbox-content"
+            style="text-align: center; font-family: var(--font-heading); font-size: var(--fs-3xl); color: var(--gray-light);">
+            Gallery Image</div>
+        <button class="lightbox-nav lightbox-next" onclick="nextLightbox()">›</button>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="footer-logo">PROJECT.ZS</div>
+                <p>Inicjatywa młodych ludzi Szczecina, którzy chcą postawić miasto na mapie eventów w Polsce.</p>
+                <div class="footer-social">
+                    <a href="https://www.instagram.com/_project.zs/" target="_blank">IG</a><a href="#">TT</a><a
+                        href="#">FB</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4 class="footer-heading">Nawigacja</h4>
+                <div class="footer-links"><a href="../index.html">Home</a><a href="events.html">Events</a><a
+                        href="lineup.html">Line-Up</a><a href="shop.html">Shop</a><a href="gallery.html">Galeria</a><a
+                        href="about.html">O Nas</a><a href="contact.html">Kontakt</a></div>
+            </div>
+            <div class="footer-col">
+                <h4 class="footer-heading">Newsletter</h4>
+                <p style="color: var(--gray); font-size: var(--fs-sm); margin-bottom: var(--space-md);">Bądź na bieżąco.
+                </p>
+                <div class="footer-newsletter">
+                    <form onsubmit="event.preventDefault()"><input type="email" placeholder="Twój email" /><button
+                            type="submit">OK</button></form>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 PROJECT.ZS. Wszystkie prawa zastrzeżone.</p>
+        </div>
+    </footer>
+
+    <script type="module">
+        import { initNav } from '/src/js/nav.js';
+        import { initAllAnimations } from '/src/js/animations.js';
+        import { initSmoothScroll } from '/src/js/smooth-scroll.js';
+        import { initMagnetic } from '/src/js/magnetic.js';
+        initNav();
+        initAllAnimations();
+        initSmoothScroll();
+        initMagnetic();
+
+        // Gallery filter
+        window.filterGallery = function (category) {
+            const items = document.querySelectorAll('.gallery-item');
+            const filters = document.querySelectorAll('.gallery-filter');
+
+            filters.forEach(f => f.classList.remove('active'));
+            event.target.classList.add('active');
+
+            items.forEach(item => {
+                if (category === 'all' || item.dataset.category === category) {
+                    item.style.display = '';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        };
+
+        // Lightbox
+        let currentIndex = 0;
+        const labels = ['V3 · Stage', 'V3 · Crowd', 'Merch Shoot', 'V3 · Kaz', 'V2 · Night', 'V3 · After', 'V2 · Vibes', 'ZS Gear', 'V3 · Fam'];
+
+        window.openLightbox = function (index) {
+            currentIndex = index;
+            document.getElementById('lightbox').classList.add('open');
+            document.getElementById('lightbox-content').textContent = labels[index];
+            document.body.style.overflow = 'hidden';
+        };
+
+        window.closeLightbox = function () {
+            document.getElementById('lightbox').classList.remove('open');
+            document.body.style.overflow = '';
+        };
+
+        window.nextLightbox = function () {
+            currentIndex = (currentIndex + 1) % labels.length;
+            document.getElementById('lightbox-content').textContent = labels[currentIndex];
+        };
+
+        window.prevLightbox = function () {
+            currentIndex = (currentIndex - 1 + labels.length) % labels.length;
+            document.getElementById('lightbox-content').textContent = labels[currentIndex];
+        };
+
+        // ESC to close
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeLightbox();
+            if (e.key === 'ArrowRight') nextLightbox();
+            if (e.key === 'ArrowLeft') prevLightbox();
+        });
+    </script>
+</body>
+
+</html>

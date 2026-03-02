@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Sklep PROJECT.ZS – merch, odzież, bilety na eventy. Limitowane kolekcje." />
+    <title>Shop – PROJECT.ZS</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="/src/styles/global.css" />
+    <link rel="stylesheet" href="/src/styles/shop.css" />
+</head>
+
+<body>
+
+    <!-- SVG Drip Filter -->
+    <svg class="drip-filter-svg" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+            <filter id="drip-filter">
+                <feTurbulence type="turbulence" baseFrequency="0.01 0.06" numOctaves="3" seed="3" result="turbulence" />
+                <feDisplacementMap in="SourceGraphic" in2="turbulence" scale="6" xChannelSelector="R"
+                    yChannelSelector="G" />
+            </filter>
+        </defs>
+    </svg>
+
+    <!-- NAV -->
+    <nav class="nav" id="nav">
+        <a href="../index.html" class="nav-logo">PROJECT.ZS</a>
+        <div class="nav-links">
+            <a href="../index.html" class="nav-link"><span class="num">01</span>Home</a>
+            <a href="events.html" class="nav-link"><span class="num">02</span>Events</a>
+            <a href="lineup.html" class="nav-link"><span class="num">03</span>Line-Up</a>
+            <a href="shop.html" class="nav-link active"><span class="num">04</span>Shop</a>
+            <a href="gallery.html" class="nav-link"><span class="num">05</span>Galeria</a>
+            <a href="about.html" class="nav-link"><span class="num">06</span>O Nas</a>
+            <a href="contact.html" class="nav-link"><span class="num">07</span>Kontakt</a>
+        </div>
+        <div class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></div>
+    </nav>
+    <div class="nav-mobile" id="mobileMenu">
+        <a href="../index.html" class="nav-link"><span class="num">01</span>Home</a>
+        <a href="events.html" class="nav-link"><span class="num">02</span>Events</a>
+        <a href="lineup.html" class="nav-link active"><span class="num">03</span>Line-Up</a>
+        <a href="shop.html" class="nav-link"><span class="num">04</span>Shop</a>
+        <a href="gallery.html" class="nav-link"><span class="num">05</span>Galeria</a>
+        <a href="about.html" class="nav-link"><span class="num">06</span>O Nas</a>
+        <a href="contact.html" class="nav-link"><span class="num">07</span>Kontakt</a>
+    </div>
+
+    <!-- HERO -->
+    <section class="shop-hero">
+        <div class="container">
+            <h1 class="section-title reveal"><span class="accent-text">Shop</span></h1>
+            <p class="reveal" style="color: var(--gray-light); font-size: var(--fs-lg); max-width: 600px;">Merch, odzież
+                i bilety. Limitowane edycje i ekskluzywne dropy.</p>
+        </div>
+    </section>
+
+    <!-- TABS & MERCH -->
+    <section class="section">
+        <div class="container">
+            <div class="shop-tabs reveal">
+                <button class="shop-tab active" onclick="switchTab('merch')">Merch</button>
+                <button class="shop-tab" onclick="switchTab('tickets')">Bilety</button>
+            </div>
+
+            <!-- MERCH TAB -->
+            <div id="merch-tab">
+                <div class="products-grid" data-stagger>
+
+                    <div class="product-card reveal">
+                        <div class="product-image-wrapper">
+                            <div class="product-image" style="background: linear-gradient(180deg, #1f1f1f, #0f0f0f);">ZS
+                                TEE</div>
+                            <span class="product-badge">Bestseller</span>
+                            <button class="product-quick-view">Szybki Podgląd</button>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">PROJECT.ZS Tee Classic</h3>
+                            <p class="product-category">Koszulka · Bawełna 100%</p>
+                            <div class="product-price-row">
+                                <span class="product-price">149 PLN</span>
+                                <div class="product-sizes">
+                                    <span class="product-size">S</span>
+                                    <span class="product-size">M</span>
+                                    <span class="product-size">L</span>
+                                    <span class="product-size">XL</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-card reveal stagger-1">
+                        <div class="product-image-wrapper">
+                            <div class="product-image" style="background: linear-gradient(180deg, #1f1f1f, #0f0f0f);">ZS
+                                HOODIE</div>
+                            <span class="product-badge">Nowy Drop</span>
+                            <button class="product-quick-view">Szybki Podgląd</button>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">PROJECT.ZS Hoodie V2</h3>
+                            <p class="product-category">Bluza · Oversize Fit</p>
+                            <div class="product-price-row">
+                                <span class="product-price">249 PLN</span>
+                                <div class="product-sizes">
+                                    <span class="product-size">M</span>
+                                    <span class="product-size">L</span>
+                                    <span class="product-size">XL</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-card reveal stagger-2">
+                        <div class="product-image-wrapper">
+                            <div class="product-image" style="background: linear-gradient(180deg, #1f1f1f, #0f0f0f);">ZS
+                                CAP</div>
+                            <button class="product-quick-view">Szybki Podgląd</button>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">PROJECT.ZS Snapback</h3>
+                            <p class="product-category">Czapka · One Size</p>
+                            <div class="product-price-row">
+                                <span class="product-price">89 PLN</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-card reveal stagger-3">
+                        <div class="product-image-wrapper">
+                            <div class="product-image" style="background: linear-gradient(180deg, #1f1f1f, #0f0f0f);">ZS
+                                VEST</div>
+                            <span class="product-badge">Limited</span>
+                            <button class="product-quick-view">Szybki Podgląd</button>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">PROJECT.ZS Kamizelka</h3>
+                            <p class="product-category">Kamizelka · Nylon</p>
+                            <div class="product-price-row">
+                                <span class="product-price">199 PLN</span>
+                                <div class="product-sizes">
+                                    <span class="product-size">M</span>
+                                    <span class="product-size">L</span>
+                                    <span class="product-size">XL</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-card reveal stagger-4">
+                        <div class="product-image-wrapper">
+                            <div class="product-image" style="background: linear-gradient(180deg, #1f1f1f, #0f0f0f);">ZS
+                                BAG</div>
+                            <button class="product-quick-view">Szybki Podgląd</button>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">PROJECT.ZS Nerka</h3>
+                            <p class="product-category">Torba · Cordura</p>
+                            <div class="product-price-row">
+                                <span class="product-price">119 PLN</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-card reveal stagger-5">
+                        <div class="product-image-wrapper">
+                            <div class="product-image" style="background: linear-gradient(180deg, #1f1f1f, #0f0f0f);">ZS
+                                LONG</div>
+                            <button class="product-quick-view">Szybki Podgląd</button>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">PROJECT.ZS Longsleeve</h3>
+                            <p class="product-category">Koszulka · Oversize</p>
+                            <div class="product-price-row">
+                                <span class="product-price">169 PLN</span>
+                                <div class="product-sizes">
+                                    <span class="product-size">S</span>
+                                    <span class="product-size">M</span>
+                                    <span class="product-size">L</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- TICKETS TAB -->
+            <div id="tickets-tab" style="display: none;">
+                <h2 class="section-title" style="margin-top: var(--space-xl);">Bilety na <span
+                        class="accent-text">PROJECT.ZS V4</span></h2>
+                <p style="color: var(--gray-light); margin-bottom: var(--space-2xl);">20 marca 2026 · Hala Odra,
+                    Szczecin</p>
+
+                <div class="tickets-grid">
+
+                    <div class="ticket-card reveal">
+                        <h3 class="ticket-tier">Early Bird</h3>
+                        <div class="ticket-price">59 <span class="currency">PLN</span></div>
+                        <div class="ticket-features">
+                            <div class="ticket-feature"><span class="check">✓</span> Wstęp na koncerty</div>
+                            <div class="ticket-feature"><span class="check">✓</span> Wstęp na after party</div>
+                            <div class="ticket-feature"><span class="check">✓</span> Dostęp do 3 scen</div>
+                        </div>
+                        <button class="btn btn-outline" style="width: 100%;">Kup Bilet</button>
+                    </div>
+
+                    <div class="ticket-card featured reveal stagger-2">
+                        <h3 class="ticket-tier">Regular</h3>
+                        <div class="ticket-price">89 <span class="currency">PLN</span></div>
+                        <div class="ticket-features">
+                            <div class="ticket-feature"><span class="check">✓</span> Wstęp na koncerty</div>
+                            <div class="ticket-feature"><span class="check">✓</span> Wstęp na after party</div>
+                            <div class="ticket-feature"><span class="check">✓</span> Dostęp do 3 scen</div>
+                            <div class="ticket-feature"><span class="check">✓</span> Drink w cenie</div>
+                        </div>
+                        <button class="btn btn-primary" style="width: 100%;">Kup Bilet</button>
+                    </div>
+
+                    <div class="ticket-card reveal stagger-4">
+                        <h3 class="ticket-tier">VIP</h3>
+                        <div class="ticket-price">179 <span class="currency">PLN</span></div>
+                        <div class="ticket-features">
+                            <div class="ticket-feature"><span class="check">✓</span> Wstęp na koncerty</div>
+                            <div class="ticket-feature"><span class="check">✓</span> Wstęp na after party</div>
+                            <div class="ticket-feature"><span class="check">✓</span> Dostęp do 3 scen</div>
+                            <div class="ticket-feature"><span class="check">✓</span> Open bar do 23:00</div>
+                            <div class="ticket-feature"><span class="check">✓</span> Strefa VIP</div>
+                            <div class="ticket-feature"><span class="check">✓</span> Meet & Greet</div>
+                        </div>
+                        <button class="btn btn-outline" style="width: 100%;">Kup Bilet</button>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="footer-logo">PROJECT.ZS</div>
+                <p>Inicjatywa młodych ludzi Szczecina, którzy chcą postawić miasto na mapie eventów w Polsce.</p>
+                <div class="footer-social">
+                    <a href="https://www.instagram.com/_project.zs/" target="_blank">IG</a><a href="#">TT</a><a
+                        href="#">FB</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4 class="footer-heading">Nawigacja</h4>
+                <div class="footer-links"><a href="../index.html">Home</a><a href="events.html">Events</a><a
+                        href="lineup.html">Line-Up</a><a href="shop.html">Shop</a><a href="gallery.html">Galeria</a><a
+                        href="about.html">O Nas</a><a href="contact.html">Kontakt</a></div>
+            </div>
+            <div class="footer-col">
+                <h4 class="footer-heading">Newsletter</h4>
+                <p style="color: var(--gray); font-size: var(--fs-sm); margin-bottom: var(--space-md);">Bądź na bieżąco.
+                </p>
+                <div class="footer-newsletter">
+                    <form onsubmit="event.preventDefault()"><input type="email" placeholder="Twój email" /><button
+                            type="submit">OK</button></form>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 PROJECT.ZS. Wszystkie prawa zastrzeżone.</p>
+        </div>
+    </footer>
+
+    <script type="module">
+        import { initNav } from '/src/js/nav.js';
+        import { initAllAnimations } from '/src/js/animations.js';
+        import { initSmoothScroll } from '/src/js/smooth-scroll.js';
+        import { initMagnetic } from '/src/js/magnetic.js';
+        initNav();
+        initAllAnimations();
+        initSmoothScroll();
+        initMagnetic();
+
+        // Tab switching
+        window.switchTab = function (tab) {
+            const merchTab = document.getElementById('merch-tab');
+            const ticketsTab = document.getElementById('tickets-tab');
+            const tabs = document.querySelectorAll('.shop-tab');
+
+            tabs.forEach(t => t.classList.remove('active'));
+
+            if (tab === 'merch') {
+                merchTab.style.display = '';
+                ticketsTab.style.display = 'none';
+                tabs[0].classList.add('active');
+            } else {
+                merchTab.style.display = 'none';
+                ticketsTab.style.display = '';
+                tabs[1].classList.add('active');
+            }
+        };
+    </script>
+</body>
+
+</html>

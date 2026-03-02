@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Kontakt z PROJECT.ZS – napisz do nas, współpracuj, dołącz do ekipy." />
+    <title>Kontakt – PROJECT.ZS</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="/src/styles/global.css" />
+    <link rel="stylesheet" href="/src/styles/contact.css" />
+</head>
+
+<body>
+
+    <!-- SVG Drip Filter -->
+    <svg class="drip-filter-svg" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+            <filter id="drip-filter">
+                <feTurbulence type="turbulence" baseFrequency="0.01 0.06" numOctaves="3" seed="3" result="turbulence" />
+                <feDisplacementMap in="SourceGraphic" in2="turbulence" scale="6" xChannelSelector="R"
+                    yChannelSelector="G" />
+            </filter>
+        </defs>
+    </svg>
+
+    <!-- NAV -->
+    <nav class="nav" id="nav">
+        <a href="../index.html" class="nav-logo">PROJECT.ZS</a>
+        <div class="nav-links">
+            <a href="../index.html" class="nav-link"><span class="num">01</span>Home</a>
+            <a href="events.html" class="nav-link"><span class="num">02</span>Events</a>
+            <a href="lineup.html" class="nav-link"><span class="num">03</span>Line-Up</a>
+            <a href="shop.html" class="nav-link"><span class="num">04</span>Shop</a>
+            <a href="gallery.html" class="nav-link"><span class="num">05</span>Galeria</a>
+            <a href="about.html" class="nav-link"><span class="num">06</span>O Nas</a>
+            <a href="contact.html" class="nav-link active"><span class="num">07</span>Kontakt</a>
+        </div>
+        <div class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></div>
+    </nav>
+    <div class="nav-mobile" id="mobileMenu">
+        <a href="../index.html" class="nav-link"><span class="num">01</span>Home</a>
+        <a href="events.html" class="nav-link"><span class="num">02</span>Events</a>
+        <a href="lineup.html" class="nav-link"><span class="num">03</span>Line-Up</a>
+        <a href="shop.html" class="nav-link"><span class="num">04</span>Shop</a>
+        <a href="gallery.html" class="nav-link"><span class="num">05</span>Galeria</a>
+        <a href="about.html" class="nav-link"><span class="num">06</span>O Nas</a>
+        <a href="contact.html" class="nav-link active"><span class="num">07</span>Kontakt</a>
+    </div>
+
+    <!-- HERO -->
+    <section class="contact-hero">
+        <div class="container">
+            <h1 class="section-title reveal">Napisz do <span class="accent-text">Nas</span></h1>
+            <p class="reveal" style="color: var(--gray-light); font-size: var(--fs-lg); max-width: 600px;">Masz pytanie?
+                Chcesz współpracować? Napisz – odezwiemy się najszybciej jak możemy.</p>
+        </div>
+    </section>
+
+    <!-- CONTACT CONTENT -->
+    <section class="section">
+        <div class="container">
+            <div class="contact-layout">
+
+                <!-- FORM -->
+                <div class="reveal-left">
+                    <form class="contact-form" onsubmit="event.preventDefault(); alert('Wiadomość wysłana! (demo)');">
+                        <div class="form-group">
+                            <label class="form-label" for="name">Imię</label>
+                            <input class="form-input" type="text" id="name" placeholder="Twoje imię" required />
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="email">Email</label>
+                            <input class="form-input" type="email" id="email" placeholder="twoj@email.pl" required />
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="subject">Temat</label>
+                            <input class="form-input" type="text" id="subject"
+                                placeholder="Np. Współpraca, Pytanie o event" />
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="message">Wiadomość</label>
+                            <textarea class="form-textarea" id="message" placeholder="Napisz swoją wiadomość..."
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="align-self: flex-start;">Wyślij
+                            Wiadomość</button>
+                    </form>
+                </div>
+
+                <!-- INFO -->
+                <div class="contact-info reveal-right">
+
+                    <div class="contact-info-item">
+                        <div class="contact-info-icon">📧</div>
+                        <div>
+                            <div class="contact-info-label">Email</div>
+                            <div class="contact-info-value"><a
+                                    href="mailto:kontakt@projectzs.pl">kontakt@projectzs.pl</a></div>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="contact-info-icon">—</div>
+                        <div>
+                            <div class="contact-info-label">Lokalizacja</div>
+                            <div class="contact-info-value">Szczecin, Polska</div>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="contact-info-icon">📱</div>
+                        <div>
+                            <div class="contact-info-label">Social Media</div>
+                            <div class="contact-info-value">Najszybsza forma kontaktu – DM na Instagramie</div>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="contact-info-icon">🤝</div>
+                        <div>
+                            <div class="contact-info-label">Współpraca</div>
+                            <div class="contact-info-value">Jesteś artystą, marką lub promotorem? Napisz do nas –
+                                jesteśmy otwarci na współprace.</div>
+                        </div>
+                    </div>
+
+                    <div class="contact-socials">
+                        <a href="https://www.instagram.com/_project.zs/" target="_blank" class="contact-social-link"
+                            aria-label="Instagram">IG</a>
+                        <a href="#" class="contact-social-link" aria-label="TikTok">TT</a>
+                        <a href="#" class="contact-social-link" aria-label="Facebook">FB</a>
+                        <a href="#" class="contact-social-link" aria-label="Twitter/X">X</a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section" style="background: var(--charcoal); text-align: center;">
+        <div class="container">
+            <h2 class="section-title reveal">Bądź Na <span class="accent-text">Bieżąco</span></h2>
+            <p class="reveal" style="color: var(--gray-light); max-width: 500px; margin: 0 auto var(--space-2xl);">
+                Zapisz się do newslettera i nigdy nie przegap nowego eventu.</p>
+            <div class="reveal" style="max-width: 450px; margin: 0 auto;">
+                <div class="footer-newsletter">
+                    <form onsubmit="event.preventDefault(); alert('Zapisano! (demo)');">
+                        <input type="email" placeholder="Twój email" required />
+                        <button type="submit">Zapisz Się</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="footer-logo">PROJECT.ZS</div>
+                <p>Inicjatywa młodych ludzi Szczecina, którzy chcą postawić miasto na mapie eventów w Polsce.</p>
+                <div class="footer-social">
+                    <a href="https://www.instagram.com/_project.zs/" target="_blank">IG</a><a href="#">TT</a><a
+                        href="#">FB</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4 class="footer-heading">Nawigacja</h4>
+                <div class="footer-links"><a href="../index.html">Home</a><a href="events.html">Events</a><a
+                        href="lineup.html">Line-Up</a><a href="shop.html">Shop</a><a href="gallery.html">Galeria</a><a
+                        href="about.html">O Nas</a><a href="contact.html">Kontakt</a></div>
+            </div>
+            <div class="footer-col">
+                <h4 class="footer-heading">Newsletter</h4>
+                <p style="color: var(--gray); font-size: var(--fs-sm); margin-bottom: var(--space-md);">Bądź na bieżąco.
+                </p>
+                <div class="footer-newsletter">
+                    <form onsubmit="event.preventDefault()"><input type="email" placeholder="Twój email" /><button
+                            type="submit">OK</button></form>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 PROJECT.ZS. Wszystkie prawa zastrzeżone.</p>
+        </div>
+    </footer>
+
+    <script type="module">
+        import { initNav } from '/src/js/nav.js';
+        import { initAllAnimations } from '/src/js/animations.js';
+        import { initSmoothScroll } from '/src/js/smooth-scroll.js';
+        import { initMagnetic } from '/src/js/magnetic.js';
+        initNav();
+        initAllAnimations();
+        initSmoothScroll();
+        initMagnetic();
+    </script>
+</body>
+
+</html>

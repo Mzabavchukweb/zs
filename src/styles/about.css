@@ -1,0 +1,208 @@
+/* ─── About Page ─── */
+
+.about-hero {
+    padding: calc(var(--nav-height) + var(--space-4xl)) 0 var(--space-3xl);
+    background:
+        radial-gradient(ellipse at 50% 40%, rgba(255, 107, 0, 0.05) 0%, transparent 50%),
+        var(--black);
+}
+
+.about-hero .section-title {
+    font-family: var(--font-drip);
+    font-size: var(--fs-3xl);
+    margin-bottom: var(--space-lg);
+    filter: url(#drip-filter);
+}
+
+.about-hero-subtitle {
+    color: var(--gray-light);
+    font-size: var(--fs-lg);
+    max-width: 650px;
+    line-height: 1.7;
+}
+
+/* ─── Story ─── */
+.story-content {
+    display: grid;
+    grid-template-columns: 1.3fr 0.7fr;
+    gap: var(--space-3xl);
+    align-items: center;
+}
+
+.story-text h3 {
+    font-family: var(--font-drip);
+    font-size: var(--fs-2xl);
+    margin-bottom: var(--space-lg);
+}
+
+.story-text p {
+    color: var(--gray-light);
+    font-size: var(--fs-base);
+    line-height: 1.8;
+    margin-bottom: var(--space-lg);
+}
+
+.story-text p:last-child {
+    margin-bottom: 0;
+}
+
+.story-text p strong {
+    color: var(--white);
+}
+
+.story-image {
+    height: 400px;
+    background: var(--charcoal);
+    border-radius: var(--border-radius-xl);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-drip);
+    font-size: var(--fs-4xl);
+    color: var(--gray-dark);
+    border: 1px solid var(--charcoal-lighter);
+}
+
+/* ─── Values ─── */
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: var(--space-lg);
+}
+
+.value-card {
+    padding: var(--space-xl);
+    background: var(--charcoal);
+    border-radius: var(--border-radius-lg);
+    border: 1px solid var(--charcoal-lighter);
+    transition: all var(--duration-normal) var(--ease-out);
+}
+
+.value-card:hover {
+    border-color: rgba(255, 107, 0, 0.2);
+    transform: translateY(-3px);
+}
+
+.value-icon {
+    font-size: var(--fs-2xl);
+    display: block;
+    margin-bottom: var(--space-md);
+}
+
+.value-title {
+    font-family: var(--font-heading);
+    font-size: var(--fs-lg);
+    margin-bottom: var(--space-sm);
+}
+
+.value-text {
+    font-size: var(--fs-sm);
+    color: var(--gray-light);
+    line-height: 1.7;
+}
+
+/* ─── Team ─── */
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: var(--space-lg);
+}
+
+.team-card {
+    text-align: center;
+    padding: var(--space-xl);
+    background: var(--charcoal-light);
+    border-radius: var(--border-radius-lg);
+    border: 1px solid var(--charcoal-lighter);
+    transition: all var(--duration-normal) var(--ease-out);
+}
+
+.team-card:hover {
+    border-color: rgba(255, 107, 0, 0.2);
+    transform: translateY(-3px);
+}
+
+.team-avatar {
+    width: 72px;
+    height: 72px;
+    background: var(--accent-gradient);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-heading);
+    font-size: var(--fs-md);
+    color: var(--black);
+    margin: 0 auto var(--space-md);
+    font-weight: 700;
+}
+
+.team-name {
+    font-family: var(--font-heading);
+    font-size: var(--fs-md);
+    margin-bottom: var(--space-2xs);
+}
+
+.team-role {
+    font-size: var(--fs-xs);
+    color: var(--gray);
+}
+
+/* ─── Partners ─── */
+.partners-strip {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--space-xl);
+    align-items: center;
+}
+
+.partner-logo {
+    padding: var(--space-lg) var(--space-2xl);
+    background: var(--charcoal);
+    border-radius: var(--border-radius-lg);
+    border: 1px solid var(--charcoal-lighter);
+    font-family: var(--font-heading);
+    font-size: var(--fs-md);
+    color: var(--gray);
+    letter-spacing: 0.05em;
+    transition: all var(--duration-normal) var(--ease-out);
+}
+
+.partner-logo:hover {
+    border-color: rgba(255, 107, 0, 0.2);
+    color: var(--white);
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 768px) {
+    .story-content {
+        grid-template-columns: 1fr;
+    }
+
+    .story-image {
+        height: 250px;
+    }
+
+    .values-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .partners-strip {
+        gap: var(--space-md);
+    }
+
+    .about-hero .section-title {
+        font-size: var(--fs-2xl);
+    }
+}
+
+@media (max-width: 480px) {
+    .values-grid {
+        grid-template-columns: 1fr;
+    }
+}

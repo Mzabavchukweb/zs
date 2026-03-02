@@ -1,0 +1,281 @@
+/* ─── Shop Page ─── */
+
+.shop-hero {
+    padding: calc(var(--nav-height) + var(--space-4xl)) 0 var(--space-3xl);
+    background:
+        radial-gradient(ellipse at 70% 30%, rgba(255, 107, 0, 0.05) 0%, transparent 50%),
+        var(--black);
+}
+
+.shop-hero .section-title {
+    font-family: var(--font-drip);
+    font-size: var(--fs-4xl);
+    margin-bottom: var(--space-lg);
+    filter: url(#drip-filter);
+}
+
+/* ─── Tabs ─── */
+.shop-tabs {
+    display: flex;
+    gap: var(--space-md);
+    margin-bottom: var(--space-2xl);
+    border-bottom: 1px solid var(--charcoal-lighter);
+    padding-bottom: var(--space-sm);
+}
+
+.shop-tab {
+    font-family: var(--font-heading);
+    font-size: var(--fs-md);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--gray);
+    padding: var(--space-sm) var(--space-md);
+    border-bottom: 2px solid transparent;
+    transition: all var(--duration-fast) var(--ease-out);
+    cursor: pointer;
+    background: none;
+}
+
+.shop-tab:hover {
+    color: var(--white);
+}
+
+.shop-tab.active {
+    color: var(--accent-orange);
+    border-bottom-color: var(--accent-orange);
+}
+
+/* ─── Products ─── */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: var(--space-lg);
+}
+
+.product-card {
+    background: var(--charcoal);
+    border-radius: var(--border-radius-lg);
+    overflow: hidden;
+    border: 1px solid var(--charcoal-lighter);
+    transition: all var(--duration-normal) var(--ease-out);
+}
+
+.product-card:hover {
+    border-color: rgba(255, 107, 0, 0.2);
+    transform: translateY(-5px);
+    box-shadow: 0 18px 48px rgba(0, 0, 0, 0.4);
+}
+
+.product-image-wrapper {
+    position: relative;
+    overflow: hidden;
+}
+
+.product-image {
+    width: 100%;
+    height: 280px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-drip);
+    font-size: var(--fs-xl);
+    color: var(--gray-dark);
+    transition: transform var(--duration-slow) var(--ease-out);
+}
+
+.product-card:hover .product-image {
+    transform: scale(1.05);
+}
+
+.product-badge {
+    position: absolute;
+    top: var(--space-md);
+    left: var(--space-md);
+    background: var(--accent-gradient);
+    color: var(--black);
+    padding: var(--space-2xs) var(--space-sm);
+    border-radius: var(--border-radius);
+    font-family: var(--font-heading);
+    font-size: var(--fs-xs);
+    letter-spacing: 0.08em;
+    font-weight: 700;
+}
+
+.product-quick-view {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: var(--space-sm);
+    background: rgba(5, 5, 5, 0.9);
+    color: var(--white);
+    font-family: var(--font-heading);
+    font-size: var(--fs-xs);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    opacity: 0;
+    transform: translateY(100%);
+    transition: all var(--duration-normal) var(--ease-out);
+    cursor: pointer;
+}
+
+.product-card:hover .product-quick-view {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.product-info {
+    padding: var(--space-md) var(--space-lg);
+}
+
+.product-name {
+    font-family: var(--font-heading);
+    font-size: var(--fs-md);
+    margin-bottom: var(--space-2xs);
+}
+
+.product-category {
+    font-size: var(--fs-xs);
+    color: var(--gray);
+    letter-spacing: 0.05em;
+    margin-bottom: var(--space-md);
+}
+
+.product-price-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.product-price {
+    font-family: var(--font-heading);
+    font-size: var(--fs-lg);
+    color: var(--accent-orange);
+}
+
+.product-sizes {
+    display: flex;
+    gap: var(--space-2xs);
+}
+
+.product-size {
+    width: 28px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--gray-dark);
+    border-radius: 4px;
+    font-size: var(--fs-xs);
+    color: var(--gray-light);
+    font-family: var(--font-body);
+}
+
+/* ─── Tickets ─── */
+.tickets-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: var(--space-xl);
+}
+
+.ticket-card {
+    background: var(--charcoal);
+    border-radius: var(--border-radius-lg);
+    padding: var(--space-2xl) var(--space-xl);
+    border: 1px solid var(--charcoal-lighter);
+    text-align: center;
+    transition: all var(--duration-normal) var(--ease-out);
+    position: relative;
+    overflow: hidden;
+}
+
+.ticket-card:hover {
+    border-color: rgba(255, 107, 0, 0.2);
+    transform: translateY(-4px);
+}
+
+.ticket-card.featured {
+    border-color: var(--accent-orange);
+    box-shadow: var(--glow-orange);
+}
+
+.ticket-card.featured::before {
+    content: 'Polecany';
+    position: absolute;
+    top: 20px;
+    right: -30px;
+    background: var(--accent-gradient);
+    color: var(--black);
+    padding: var(--space-2xs) var(--space-2xl);
+    font-family: var(--font-heading);
+    font-size: var(--fs-xs);
+    letter-spacing: 0.1em;
+    transform: rotate(45deg);
+    font-weight: 700;
+}
+
+.ticket-tier {
+    font-family: var(--font-heading);
+    font-size: var(--fs-xl);
+    margin-bottom: var(--space-lg);
+    letter-spacing: 0.08em;
+}
+
+.ticket-price {
+    font-family: var(--font-drip);
+    font-size: var(--fs-3xl);
+    color: var(--accent-orange);
+    margin-bottom: var(--space-xl);
+    line-height: 1;
+}
+
+.ticket-price .currency {
+    font-family: var(--font-heading);
+    font-size: var(--fs-lg);
+    color: var(--gray-light);
+}
+
+.ticket-features {
+    margin-bottom: var(--space-xl);
+    text-align: left;
+}
+
+.ticket-feature {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    padding: var(--space-sm) 0;
+    border-bottom: 1px solid var(--charcoal-lighter);
+    font-size: var(--fs-sm);
+    color: var(--gray-light);
+}
+
+.ticket-feature:last-child {
+    border-bottom: none;
+}
+
+.ticket-feature .check {
+    color: var(--accent-orange);
+    font-size: var(--fs-sm);
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 768px) {
+    .products-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .tickets-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .shop-hero .section-title {
+        font-size: var(--fs-3xl);
+    }
+}
+
+@media (max-width: 480px) {
+    .products-grid {
+        grid-template-columns: 1fr;
+    }
+}

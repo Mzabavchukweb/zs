@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Nadchodzące i archiwalne eventy PROJECT.ZS. Koncerty, festiwale i after party w Szczecinie." />
+    <title>Events – PROJECT.ZS</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="/src/styles/global.css" />
+    <link rel="stylesheet" href="/src/styles/events.css" />
+</head>
+
+<body>
+
+    <!-- SVG Drip Filter -->
+    <svg class="drip-filter-svg" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+            <filter id="drip-filter">
+                <feTurbulence type="turbulence" baseFrequency="0.01 0.06" numOctaves="3" seed="3" result="turbulence" />
+                <feDisplacementMap in="SourceGraphic" in2="turbulence" scale="6" xChannelSelector="R"
+                    yChannelSelector="G" />
+            </filter>
+        </defs>
+    </svg>
+
+    <!-- NAV -->
+    <nav class="nav" id="nav">
+        <a href="../index.html" class="nav-logo">PROJECT.ZS</a>
+        <div class="nav-links">
+            <a href="../index.html" class="nav-link"><span class="num">01</span>Home</a>
+            <a href="events.html" class="nav-link active"><span class="num">02</span>Events</a>
+            <a href="lineup.html" class="nav-link"><span class="num">03</span>Line-Up</a>
+            <a href="shop.html" class="nav-link"><span class="num">04</span>Shop</a>
+            <a href="gallery.html" class="nav-link"><span class="num">05</span>Galeria</a>
+            <a href="about.html" class="nav-link"><span class="num">06</span>O Nas</a>
+            <a href="contact.html" class="nav-link"><span class="num">07</span>Kontakt</a>
+        </div>
+        <div class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></div>
+    </nav>
+    <div class="nav-mobile" id="mobileMenu">
+        <a href="../index.html" class="nav-link"><span class="num">01</span>Home</a>
+        <a href="events.html" class="nav-link active"><span class="num">02</span>Events</a>
+        <a href="lineup.html" class="nav-link"><span class="num">03</span>Line-Up</a>
+        <a href="shop.html" class="nav-link"><span class="num">04</span>Shop</a>
+        <a href="gallery.html" class="nav-link"><span class="num">05</span>Galeria</a>
+        <a href="about.html" class="nav-link"><span class="num">06</span>O Nas</a>
+        <a href="contact.html" class="nav-link"><span class="num">07</span>Kontakt</a>
+    </div>
+
+    <!-- HERO -->
+    <section class="events-hero">
+        <div class="container">
+            <h1 class="section-title reveal">Nasze <span class="accent-text">Eventy</span></h1>
+            <p class="reveal" style="color: var(--gray-light); font-size: var(--fs-lg); max-width: 600px;">Odkryj
+                nadchodzące wydarzenia i zanurz się w archiwum niezapomnianych nocy.</p>
+        </div>
+    </section>
+
+    <!-- UPCOMING EVENTS -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title reveal">Nadchodzące <span class="accent-text">Wydarzenia</span></h2>
+            <div class="events-list">
+
+                <div class="event-large reveal">
+                    <div class="event-large-image" style="background: linear-gradient(135deg, #1a0a2e, #16213e);">V4
+                    </div>
+                    <div class="event-large-content">
+                        <div class="event-large-date">20 MARCA 2026</div>
+                        <h3 class="event-large-title">PROJECT.ZS V4</h3>
+                        <div class="event-large-venue">Hala Odra, Szczecin</div>
+                        <p class="event-large-description">Czwarta edycja naszego flagowego eventu. Trzy sceny, najlepsi
+                            artyści polskiej sceny rap i hip-hop, after party do rana. 18+</p>
+                        <div class="event-large-artists">
+                            <span class="event-large-artist">Louis Villain</span>
+                            <span class="event-large-artist">Sarius</span>
+                            <span class="event-large-artist">Kony</span>
+                            <span class="event-large-artist">Skumaj</span>
+                            <span class="event-large-artist">DJ Support</span>
+                        </div>
+                        <div class="event-large-footer">
+                            <span class="event-large-price">od 59 PLN</span>
+                            <a href="shop.html" class="btn btn-primary"
+                                style="padding: var(--space-sm) var(--space-xl);">Kup Bilet</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="event-large reveal">
+                    <div class="event-large-content" style="order: -1;">
+                        <div class="event-large-date">WKRÓTCE</div>
+                        <h3 class="event-large-title">PROJECT.ZS V5</h3>
+                        <div class="event-large-venue">Lokalizacja do ogłoszenia</div>
+                        <p class="event-large-description">Piąta odsłona. Nowi artyści, nowe doznania. Śledź nasze
+                            social media, żeby nie przegapić ogłoszenia line-upu.</p>
+                        <div class="event-large-artists">
+                            <span class="event-large-artist">Line-up wkrótce</span>
+                        </div>
+                        <div class="event-large-footer">
+                            <span class="event-large-price">TBA</span>
+                            <a href="contact.html" class="btn btn-outline"
+                                style="padding: var(--space-sm) var(--space-xl);">Powiadom Mnie</a>
+                        </div>
+                    </div>
+                    <div class="event-large-image" style="background: linear-gradient(135deg, #0a1628, #1a2a4a);">V5
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- PAST EVENTS -->
+    <section class="section" style="background: var(--charcoal);">
+        <div class="container">
+            <h2 class="section-title reveal">Archiwum <span class="accent-text">Eventów</span></h2>
+            <div class="past-events-grid" data-stagger>
+
+                <div class="past-event-card reveal">
+                    <div class="past-event-card-bg" style="background: linear-gradient(135deg, #2a1a0a, #1a1a2a);">
+                    </div>
+                    <div class="past-event-card-overlay">
+                        <h3 class="past-event-card-title">PROJECT.ZS V3 feat. Kaz Bałagane</h3>
+                        <span class="past-event-card-date">11.10.2025</span>
+                    </div>
+                </div>
+
+                <div class="past-event-card reveal stagger-1">
+                    <div class="past-event-card-bg" style="background: linear-gradient(135deg, #1a2a0a, #0a1a2a);">
+                    </div>
+                    <div class="past-event-card-overlay">
+                        <h3 class="past-event-card-title">PROJECT.ZS V2</h3>
+                        <span class="past-event-card-date">2025</span>
+                    </div>
+                </div>
+
+                <div class="past-event-card reveal stagger-2">
+                    <div class="past-event-card-bg" style="background: linear-gradient(135deg, #0a0a2a, #2a0a1a);">
+                    </div>
+                    <div class="past-event-card-overlay">
+                        <h3 class="past-event-card-title">PROJECT.ZS V1 – Początek</h3>
+                        <span class="past-event-card-date">2024</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="footer-logo">PROJECT.ZS</div>
+                <p>Inicjatywa młodych ludzi Szczecina, którzy chcą postawić miasto na mapie eventów w Polsce.</p>
+                <div class="footer-social">
+                    <a href="https://www.instagram.com/_project.zs/" target="_blank">IG</a>
+                    <a href="#">TT</a>
+                    <a href="#">FB</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4 class="footer-heading">Nawigacja</h4>
+                <div class="footer-links">
+                    <a href="../index.html">Home</a>
+                    <a href="events.html">Events</a>
+                    <a href="lineup.html">Line-Up</a>
+                    <a href="shop.html">Shop</a>
+                    <a href="gallery.html">Galeria</a>
+                    <a href="about.html">O Nas</a>
+                    <a href="contact.html">Kontakt</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4 class="footer-heading">Newsletter</h4>
+                <p style="color: var(--gray); font-size: var(--fs-sm); margin-bottom: var(--space-md);">Bądź na bieżąco.
+                </p>
+                <div class="footer-newsletter">
+                    <form onsubmit="event.preventDefault()"><input type="email" placeholder="Twój email" /><button
+                            type="submit">OK</button></form>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 PROJECT.ZS. Wszystkie prawa zastrzeżone.</p>
+        </div>
+    </footer>
+
+    <script type="module">
+        import { initNav } from '/src/js/nav.js';
+        import { initAllAnimations } from '/src/js/animations.js';
+        import { initSmoothScroll } from '/src/js/smooth-scroll.js';
+        import { initMagnetic } from '/src/js/magnetic.js';
+        initNav();
+        initAllAnimations();
+        initSmoothScroll();
+        initMagnetic();
+    </script>
+</body>
+
+</html>

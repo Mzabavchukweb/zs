@@ -1,0 +1,219 @@
+/* ─── Line-Up Page ─── */
+
+.lineup-hero {
+    padding: calc(var(--nav-height) + var(--space-4xl)) 0 var(--space-3xl);
+    background:
+        radial-gradient(ellipse at 50% 30%, rgba(139, 92, 246, 0.05) 0%, transparent 50%),
+        var(--black);
+}
+
+.lineup-hero .section-title {
+    font-family: var(--font-drip);
+    font-size: var(--fs-4xl);
+    margin-bottom: var(--space-lg);
+    filter: url(#drip-filter);
+}
+
+/* ─── Headliners ─── */
+.headliners-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: var(--space-xl);
+}
+
+.headliner-card {
+    position: relative;
+    border-radius: var(--border-radius-lg);
+    overflow: hidden;
+    background: var(--charcoal);
+    border: 1px solid var(--charcoal-lighter);
+    transition: all var(--duration-normal) var(--ease-out);
+}
+
+.headliner-card:hover {
+    border-color: rgba(255, 107, 0, 0.25);
+    transform: translateY(-4px);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4), var(--glow-orange);
+}
+
+.headliner-card-bg {
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-drip);
+    font-size: var(--fs-hero);
+    color: var(--gray-dark);
+    background: linear-gradient(135deg, var(--charcoal-light), var(--charcoal));
+    transition: transform var(--duration-slow) var(--ease-out);
+}
+
+.headliner-card:hover .headliner-card-bg {
+    transform: scale(1.04);
+}
+
+.headliner-card-content {
+    padding: var(--space-lg) var(--space-xl);
+}
+
+.headliner-tag {
+    font-family: var(--font-heading);
+    font-size: var(--fs-xs);
+    color: var(--accent-orange);
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+}
+
+.headliner-name {
+    font-family: var(--font-drip);
+    font-size: var(--fs-2xl);
+    margin: var(--space-xs) 0;
+}
+
+.headliner-genre {
+    font-size: var(--fs-sm);
+    color: var(--gray);
+}
+
+.headliner-socials {
+    display: flex;
+    gap: var(--space-sm);
+    margin-top: var(--space-md);
+}
+
+.headliner-social-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border: 1px solid var(--gray-dark);
+    border-radius: 50%;
+    font-size: var(--fs-xs);
+    font-family: var(--font-heading);
+    color: var(--gray-light);
+    transition: all var(--duration-fast) var(--ease-out);
+}
+
+.headliner-social-link:hover {
+    border-color: var(--accent-orange);
+    color: var(--accent-orange);
+}
+
+/* ─── Artists Grid ─── */
+.artists-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: var(--space-lg);
+}
+
+.artist-card {
+    text-align: center;
+    padding: var(--space-xl) var(--space-md);
+    border-radius: var(--border-radius-lg);
+    background: var(--charcoal-light);
+    border: 1px solid var(--charcoal-lighter);
+    transition: all var(--duration-normal) var(--ease-out);
+}
+
+.artist-card:hover {
+    border-color: rgba(255, 107, 0, 0.2);
+    transform: translateY(-3px);
+}
+
+.artist-avatar {
+    width: 64px;
+    height: 64px;
+    background: var(--accent-gradient);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-heading);
+    font-size: var(--fs-md);
+    color: var(--black);
+    margin: 0 auto var(--space-md);
+    font-weight: 700;
+}
+
+.artist-name {
+    font-family: var(--font-heading);
+    font-size: var(--fs-md);
+    margin-bottom: var(--space-2xs);
+}
+
+.artist-role {
+    font-size: var(--fs-xs);
+    color: var(--gray);
+}
+
+/* ─── Schedule ─── */
+.schedule-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: var(--space-xl);
+}
+
+.schedule-stage {
+    background: var(--charcoal);
+    border-radius: var(--border-radius-lg);
+    padding: var(--space-xl);
+    border: 1px solid var(--charcoal-lighter);
+}
+
+.stage-name {
+    font-family: var(--font-heading);
+    font-size: var(--fs-lg);
+    margin-bottom: var(--space-lg);
+    color: var(--accent-orange);
+}
+
+.schedule-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--space-sm) 0;
+    border-bottom: 1px solid var(--charcoal-lighter);
+    transition: background var(--duration-fast);
+}
+
+.schedule-item:last-child {
+    border-bottom: none;
+}
+
+.schedule-item:hover {
+    background: rgba(255, 107, 0, 0.03);
+    padding-left: var(--space-sm);
+}
+
+.schedule-time {
+    font-family: var(--font-heading);
+    font-size: var(--fs-md);
+    color: var(--accent-orange);
+    min-width: 60px;
+}
+
+.schedule-artist-name {
+    font-family: var(--font-heading);
+    font-size: var(--fs-sm);
+    color: var(--gray-light);
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 768px) {
+    .headliners-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .artists-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .schedule-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .lineup-hero .section-title {
+        font-size: var(--fs-3xl);
+    }
+}

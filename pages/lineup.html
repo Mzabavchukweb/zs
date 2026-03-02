@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Line-Up PROJECT.ZS – poznaj artystów, headlinerów i harmonogram scen." />
+    <title>Line-Up – PROJECT.ZS</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="/src/styles/global.css" />
+    <link rel="stylesheet" href="/src/styles/lineup.css" />
+</head>
+
+<body>
+
+    <!-- SVG Drip Filter -->
+    <svg class="drip-filter-svg" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+            <filter id="drip-filter">
+                <feTurbulence type="turbulence" baseFrequency="0.01 0.06" numOctaves="3" seed="3" result="turbulence" />
+                <feDisplacementMap in="SourceGraphic" in2="turbulence" scale="6" xChannelSelector="R"
+                    yChannelSelector="G" />
+            </filter>
+        </defs>
+    </svg>
+
+    <!-- NAV -->
+    <nav class="nav" id="nav">
+        <a href="../index.html" class="nav-logo">PROJECT.ZS</a>
+        <div class="nav-links">
+            <a href="../index.html" class="nav-link"><span class="num">01</span>Home</a>
+            <a href="events.html" class="nav-link"><span class="num">02</span>Events</a>
+            <a href="lineup.html" class="nav-link active"><span class="num">03</span>Line-Up</a>
+            <a href="shop.html" class="nav-link"><span class="num">04</span>Shop</a>
+            <a href="gallery.html" class="nav-link"><span class="num">05</span>Galeria</a>
+            <a href="about.html" class="nav-link"><span class="num">06</span>O Nas</a>
+            <a href="contact.html" class="nav-link"><span class="num">07</span>Kontakt</a>
+        </div>
+        <div class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></div>
+    </nav>
+    <div class="nav-mobile" id="mobileMenu">
+        <a href="../index.html" class="nav-link"><span class="num">01</span>Home</a>
+        <a href="events.html" class="nav-link"><span class="num">02</span>Events</a>
+        <a href="lineup.html" class="nav-link active"><span class="num">03</span>Line-Up</a>
+        <a href="shop.html" class="nav-link"><span class="num">04</span>Shop</a>
+        <a href="gallery.html" class="nav-link"><span class="num">05</span>Galeria</a>
+        <a href="about.html" class="nav-link"><span class="num">06</span>O Nas</a>
+        <a href="contact.html" class="nav-link"><span class="num">07</span>Kontakt</a>
+    </div>
+
+    <!-- HERO -->
+    <section class="lineup-hero">
+        <div class="container">
+            <h1 class="section-title reveal">Line-Up <span class="accent-text">V4</span></h1>
+            <p class="reveal" style="color: var(--gray-light); font-size: var(--fs-lg); max-width: 600px;">20 marca 2026
+                · Hala Odra, Szczecin</p>
+        </div>
+    </section>
+
+    <!-- HEADLINERS -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title reveal"><span class="accent-text">Headlinerzy</span></h2>
+            <div class="headliners-grid" data-stagger>
+
+                <div class="headliner-card reveal">
+                    <div class="headliner-card-bg">LV</div>
+                    <div class="headliner-card-content">
+                        <span class="headliner-tag">Headliner</span>
+                        <h3 class="headliner-name">Louis Villain</h3>
+                        <span class="headliner-genre">Rap · Hip-Hop</span>
+                        <div class="headliner-socials">
+                            <a href="#" class="headliner-social-link">IG</a>
+                            <a href="#" class="headliner-social-link">SP</a>
+                            <a href="#" class="headliner-social-link">YT</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="headliner-card reveal stagger-2">
+                    <div class="headliner-card-bg">S</div>
+                    <div class="headliner-card-content">
+                        <span class="headliner-tag">Headliner</span>
+                        <h3 class="headliner-name">Sarius</h3>
+                        <span class="headliner-genre">Rap · Boom Bap</span>
+                        <div class="headliner-socials">
+                            <a href="#" class="headliner-social-link">IG</a>
+                            <a href="#" class="headliner-social-link">SP</a>
+                            <a href="#" class="headliner-social-link">YT</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SUPPORTING ARTISTS -->
+    <section class="section" style="background: var(--charcoal);">
+        <div class="container">
+            <h2 class="section-title reveal">Pozostali <span class="accent-text">Artyści</span></h2>
+            <div class="artists-grid" data-stagger>
+
+                <div class="artist-card reveal">
+                    <div class="artist-avatar">K</div>
+                    <h3 class="artist-name">Kony</h3>
+                    <span class="artist-role">Rap</span>
+                </div>
+
+                <div class="artist-card reveal stagger-1">
+                    <div class="artist-avatar">S</div>
+                    <h3 class="artist-name">Skumaj</h3>
+                    <span class="artist-role">Rap</span>
+                </div>
+
+                <div class="artist-card reveal stagger-2">
+                    <div class="artist-avatar">DJ</div>
+                    <h3 class="artist-name">DJ Set 1</h3>
+                    <span class="artist-role">After Party · Stage 2</span>
+                </div>
+
+                <div class="artist-card reveal stagger-3">
+                    <div class="artist-avatar">DJ</div>
+                    <h3 class="artist-name">DJ Set 2</h3>
+                    <span class="artist-role">After Party · Stage 3</span>
+                </div>
+
+                <div class="artist-card reveal stagger-4">
+                    <div class="artist-avatar">TBA</div>
+                    <h3 class="artist-name">Wkrótce</h3>
+                    <span class="artist-role">Ogłosimy niebawem</span>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SCHEDULE -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title reveal">Harmonogram <span class="accent-text">Scen</span></h2>
+            <div class="schedule-grid" data-stagger>
+
+                <div class="schedule-stage reveal">
+                    <h3 class="stage-name">Main Stage</h3>
+                    <div class="schedule-item">
+                        <span class="schedule-time">20:00</span>
+                        <span class="schedule-artist-name">Otwarcie bram</span>
+                    </div>
+                    <div class="schedule-item">
+                        <span class="schedule-time">21:00</span>
+                        <span class="schedule-artist-name">Kony</span>
+                    </div>
+                    <div class="schedule-item">
+                        <span class="schedule-time">22:00</span>
+                        <span class="schedule-artist-name">Skumaj</span>
+                    </div>
+                    <div class="schedule-item">
+                        <span class="schedule-time">23:00</span>
+                        <span class="schedule-artist-name">Sarius</span>
+                    </div>
+                    <div class="schedule-item">
+                        <span class="schedule-time">00:00</span>
+                        <span class="schedule-artist-name">Louis Villain</span>
+                    </div>
+                </div>
+
+                <div class="schedule-stage reveal stagger-2">
+                    <h3 class="stage-name">Stage 2 – After</h3>
+                    <div class="schedule-item">
+                        <span class="schedule-time">01:00</span>
+                        <span class="schedule-artist-name">DJ Set 1</span>
+                    </div>
+                    <div class="schedule-item">
+                        <span class="schedule-time">02:30</span>
+                        <span class="schedule-artist-name">DJ Set 2</span>
+                    </div>
+                    <div class="schedule-item">
+                        <span class="schedule-time">04:00</span>
+                        <span class="schedule-artist-name">Closing Set</span>
+                    </div>
+                </div>
+
+                <div class="schedule-stage reveal stagger-4">
+                    <h3 class="stage-name">🌊 Stage 3 – Chill</h3>
+                    <div class="schedule-item">
+                        <span class="schedule-time">22:00</span>
+                        <span class="schedule-artist-name">Open Deck</span>
+                    </div>
+                    <div class="schedule-item">
+                        <span class="schedule-time">00:00</span>
+                        <span class="schedule-artist-name">Ambient Set</span>
+                    </div>
+                    <div class="schedule-item">
+                        <span class="schedule-time">02:00</span>
+                        <span class="schedule-artist-name">Late Night Vibes</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="footer-logo">PROJECT.ZS</div>
+                <p>Inicjatywa młodych ludzi Szczecina, którzy chcą postawić miasto na mapie eventów w Polsce.</p>
+                <div class="footer-social">
+                    <a href="https://www.instagram.com/_project.zs/" target="_blank">IG</a>
+                    <a href="#">TT</a>
+                    <a href="#">FB</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4 class="footer-heading">Nawigacja</h4>
+                <div class="footer-links">
+                    <a href="../index.html">Home</a><a href="events.html">Events</a><a href="lineup.html">Line-Up</a><a
+                        href="shop.html">Shop</a><a href="gallery.html">Galeria</a><a href="about.html">O Nas</a><a
+                        href="contact.html">Kontakt</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4 class="footer-heading">Newsletter</h4>
+                <p style="color: var(--gray); font-size: var(--fs-sm); margin-bottom: var(--space-md);">Bądź na bieżąco.
+                </p>
+                <div class="footer-newsletter">
+                    <form onsubmit="event.preventDefault()"><input type="email" placeholder="Twój email" /><button
+                            type="submit">OK</button></form>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 PROJECT.ZS. Wszystkie prawa zastrzeżone.</p>
+        </div>
+    </footer>
+
+    <script type="module">
+        import { initNav } from '/src/js/nav.js';
+        import { initAllAnimations } from '/src/js/animations.js';
+        import { initSmoothScroll } from '/src/js/smooth-scroll.js';
+        import { initMagnetic } from '/src/js/magnetic.js';
+        initNav();
+        initAllAnimations();
+        initSmoothScroll();
+        initMagnetic();
+    </script>
+</body>
+
+</html>

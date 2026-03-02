@@ -1,0 +1,190 @@
+/* ─── Events Page ─── */
+
+.events-hero {
+    padding: calc(var(--nav-height) + var(--space-4xl)) 0 var(--space-3xl);
+    background:
+        radial-gradient(ellipse at 30% 30%, rgba(255, 107, 0, 0.05) 0%, transparent 50%),
+        var(--black);
+}
+
+.events-hero .section-title {
+    font-family: var(--font-drip);
+    font-size: var(--fs-4xl);
+    margin-bottom: var(--space-lg);
+    filter: url(#drip-filter);
+}
+
+/* ─── Large Event Cards ─── */
+.events-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3xl);
+}
+
+.event-large {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-2xl);
+    align-items: center;
+    border: 1px solid var(--charcoal-lighter);
+    border-radius: var(--border-radius-lg);
+    overflow: hidden;
+    background: var(--charcoal);
+    transition: border-color var(--duration-normal);
+}
+
+.event-large:hover {
+    border-color: rgba(255, 107, 0, 0.2);
+}
+
+.event-large-image {
+    height: 100%;
+    min-height: 380px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-drip);
+    font-size: var(--fs-4xl);
+    color: var(--gray-dark);
+    transition: transform var(--duration-slow) var(--ease-out);
+}
+
+.event-large:hover .event-large-image {
+    transform: scale(1.04);
+}
+
+.event-large-content {
+    padding: var(--space-2xl);
+}
+
+.event-large-date {
+    font-family: var(--font-heading);
+    font-size: var(--fs-sm);
+    color: var(--accent-orange);
+    letter-spacing: 0.15em;
+    margin-bottom: var(--space-sm);
+}
+
+.event-large-title {
+    font-family: var(--font-drip);
+    font-size: var(--fs-2xl);
+    margin-bottom: var(--space-sm);
+}
+
+.event-large-venue {
+    color: var(--gray);
+    font-size: var(--fs-sm);
+    margin-bottom: var(--space-lg);
+}
+
+.event-large-description {
+    color: var(--gray-light);
+    font-size: var(--fs-base);
+    line-height: 1.7;
+    margin-bottom: var(--space-lg);
+}
+
+.event-large-artists {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-xs);
+    margin-bottom: var(--space-xl);
+}
+
+.event-large-artist {
+    padding: var(--space-2xs) var(--space-sm);
+    background: var(--charcoal-lighter);
+    border-radius: 4px;
+    font-size: var(--fs-xs);
+    color: var(--gray-light);
+    border: 1px solid var(--gray-dark);
+    font-family: var(--font-heading);
+    letter-spacing: 0.05em;
+}
+
+.event-large-footer {
+    display: flex;
+    align-items: center;
+    gap: var(--space-xl);
+}
+
+.event-large-price {
+    font-family: var(--font-heading);
+    font-size: var(--fs-lg);
+    color: var(--accent-orange);
+}
+
+/* ─── Past Events ─── */
+.past-events-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--space-lg);
+}
+
+.past-event-card {
+    position: relative;
+    border-radius: var(--border-radius-lg);
+    overflow: hidden;
+    height: 260px;
+    cursor: pointer;
+    transition: transform var(--duration-normal) var(--ease-out);
+}
+
+.past-event-card:hover {
+    transform: translateY(-4px);
+}
+
+.past-event-card-bg {
+    position: absolute;
+    inset: 0;
+    transition: transform var(--duration-slow) var(--ease-out);
+}
+
+.past-event-card:hover .past-event-card-bg {
+    transform: scale(1.08);
+}
+
+.past-event-card-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.85) 0%, rgba(0, 0, 0, 0.2) 60%);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: var(--space-lg);
+}
+
+.past-event-card-title {
+    font-family: var(--font-heading);
+    font-size: var(--fs-lg);
+    margin-bottom: var(--space-2xs);
+}
+
+.past-event-card-date {
+    font-size: var(--fs-xs);
+    color: var(--gray-light);
+    letter-spacing: 0.1em;
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 768px) {
+    .event-large {
+        grid-template-columns: 1fr;
+    }
+
+    .event-large-image {
+        min-height: 220px;
+    }
+
+    .event-large-content {
+        padding: var(--space-lg);
+    }
+
+    .events-hero .section-title {
+        font-size: var(--fs-3xl);
+    }
+
+    .past-events-grid {
+        grid-template-columns: 1fr;
+    }
+}
